@@ -1,5 +1,3 @@
-# cmpe255-agentic-data-science
-
 # Titanic Dataset
 
 ## Overview
