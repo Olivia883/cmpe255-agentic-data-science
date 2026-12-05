@@ -4,17 +4,14 @@
 
 | Information | Details |
 |---|---|
-| University | San José State University |
-| Course | CMPE 255 - Data Mining |
 | Assignment | Midterm Project |
-| Semester | Fall 2026 |
 | Author | Olivia Hunter |
 | Dataset | Titanic |
 | Programming Language | Python |
 | Problem Type | Binary Classification |
 | LLM Provider | Ollama |
 | Language Model | Qwen 2.5 7B |
-| Experiment Status | Evaluation completed; reporting recovered |
+| Experiment Status | Evaluation Completed; Reporting Recovered |
 
 ## Project Overview
 
