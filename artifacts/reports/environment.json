@@ -1,0 +1,20 @@
+{
+    "python_version": "3.11.4",
+    "platform": "Darwin",
+    "platform_release": "27.2.0",
+    "architecture": "x86_64",
+    "packages": {
+        "pandas": "3.1.2",
+        "numpy": "2.4.6",
+        "scikit-learn": "1.9.1",
+        "matplotlib": "3.11.2",
+        "seaborn": "0.13.2",
+        "langgraph": "1.2.25",
+        "langchain": "1.5.2",
+        "langchain-ollama": "1.2.0",
+        "python-dotenv": "1.2.4",
+        "typing-extensions": "4.16.0",
+        "joblib": "1.6.0",
+        "pytest": "9.2.0"
+    }
+}

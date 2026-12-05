@@ -1,0 +1,11 @@
+[
+    {
+        "agent": "Reporting Agent",
+        "skill": "reporting",
+        "skill_sha256": "0217e1004b1290e0f039bf7c19c5c438ce09c321a5059136a46fb1eaf2c22faf",
+        "task": "Review factual project reporting. Report only available results. Do not fabricate missing evidence. Do not request repeated hold-out evaluation.",
+        "verdict": "GO",
+        "reason": "Deterministic execution mode. Python safety checks remain active.",
+        "mode": "deterministic"
+    }
+]

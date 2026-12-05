@@ -1,0 +1,30 @@
+{
+    "verdict": "GO",
+    "checks": {
+        "approved_features": true,
+        "no_split_overlap": true,
+        "split_configuration": true,
+        "training_alignment": true,
+        "stratified_cv_folds": true,
+        "pipeline_integrity": true,
+        "unfitted_original_preprocessor": true,
+        "baseline_included": true,
+        "all_metrics_reported": true,
+        "model_selection_integrity": true,
+        "final_models_fitted": true,
+        "holdout_isolation": true,
+        "training_only_eda": true
+    },
+    "leakage_probes": {
+        "reject_alive": true,
+        "reject_boat": true,
+        "reject_body": true,
+        "reject_survived": true,
+        "reject_unknown_feature": true,
+        "reject_duplicate_feature": true
+    },
+    "failed_checks": [],
+    "failed_probes": [],
+    "total_checks": 19,
+    "passed_checks": 19
+}

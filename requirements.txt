@@ -1,0 +1,25 @@
+# Data analysis
+pandas
+numpy
+
+# Machine learning
+scikit-learn>=1.2
+joblib
+
+# Data visualization
+matplotlib
+seaborn
+
+# AI and multi-agent workflow
+langchain
+langchain-ollama
+langgraph
+
+# Environment variables
+python-dotenv
+
+# Python type support
+typing-extensions
+
+# Automated testing
+pytest

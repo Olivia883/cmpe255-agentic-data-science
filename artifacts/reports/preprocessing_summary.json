@@ -1,0 +1,20 @@
+{
+    "numeric_features": [
+        "age",
+        "sibsp",
+        "parch",
+        "fare"
+    ],
+    "categorical_features": [
+        "pclass",
+        "sex",
+        "embarked"
+    ],
+    "numeric_imputation": "median",
+    "categorical_imputation": "most_frequent",
+    "numeric_scaling": "StandardScaler",
+    "categorical_encoding": "OneHotEncoder",
+    "unknown_categories": "ignore",
+    "pipeline_fitted": false,
+    "fit_scope": "training folds only during CV"
+}

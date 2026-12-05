@@ -1,0 +1,48 @@
+{
+    "project_name": "Agentic Data Science System",
+    "course_name": "CMPE 255 - Data Mining",
+    "dataset": "Titanic",
+    "dataset_source": "https://github.com/mwaskom/seaborn-data/blob/master/titanic.csv",
+    "target": "survived",
+    "features": [
+        "age",
+        "sibsp",
+        "parch",
+        "fare",
+        "pclass",
+        "sex",
+        "embarked"
+    ],
+    "numeric_features": [
+        "age",
+        "sibsp",
+        "parch",
+        "fare"
+    ],
+    "categorical_features": [
+        "pclass",
+        "sex",
+        "embarked"
+    ],
+    "forbidden_features": [
+        "alive",
+        "boat",
+        "body",
+        "survived"
+    ],
+    "random_state": 42,
+    "test_size": 0.2,
+    "cv_folds": 5,
+    "selection_metric": "f1",
+    "metrics": [
+        "accuracy",
+        "precision",
+        "recall",
+        "f1",
+        "roc_auc"
+    ],
+    "use_llm": true,
+    "llm_provider": "ollama",
+    "ollama_model": "qwen2.5:7b",
+    "ollama_base_url": "http://localhost:11434"
+}

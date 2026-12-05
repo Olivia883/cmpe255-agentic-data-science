@@ -1,0 +1,66 @@
+# Private environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+venv_backup/
+.venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python build files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyCharm settings
+.idea/
+*.iml
+
+# VS Code settings
+.vscode/
+
+# Testing cache files
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Type checking cache
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook cache
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Private credentials
+credentials.json
+secrets.json
+*.pem
+*.key
+# Local dataset
+data/titanic.csv

@@ -1,0 +1,30 @@
+{
+    "dataset_scope": "training_only",
+    "rows": 712,
+    "columns": 8,
+    "missing_values": {
+        "age": 137,
+        "sibsp": 0,
+        "parch": 0,
+        "fare": 0,
+        "pclass": 0,
+        "sex": 0,
+        "embarked": 2,
+        "survived": 0
+    },
+    "missing_percentages": {
+        "age": 19.241573033707866,
+        "sibsp": 0.0,
+        "parch": 0.0,
+        "fare": 0.0,
+        "pclass": 0.0,
+        "sex": 0.0,
+        "embarked": 0.2808988764044944,
+        "survived": 0.0
+    },
+    "class_distribution": {
+        "0": 439,
+        "1": 273
+    },
+    "duplicate_feature_rows": 84
+}

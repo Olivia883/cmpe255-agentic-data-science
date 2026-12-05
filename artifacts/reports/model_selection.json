@@ -1,0 +1,8 @@
+{
+    "selected_model": "random_forest",
+    "selection_metric": "f1",
+    "selected_cv_f1": 0.7359885102922079,
+    "baseline_cv_f1": 0.0,
+    "selection_scope": "training_only",
+    "holdout_used": false
+}

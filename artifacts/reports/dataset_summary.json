@@ -1,0 +1,29 @@
+{
+    "dataset": "Titanic",
+    "source": "https://github.com/mwaskom/seaborn-data/blob/master/titanic.csv",
+    "local_path": "data/titanic.csv",
+    "loading_method": "Local CSV",
+    "dataset_sha256": "81787d320d7f7b03df935e91de8bd19e11d45c5bbcab86ef4d4a76dc91b7d4f2",
+    "total_rows": 891,
+    "training_rows": 712,
+    "holdout_rows": 179,
+    "features": [
+        "age",
+        "sibsp",
+        "parch",
+        "fare",
+        "pclass",
+        "sex",
+        "embarked"
+    ],
+    "target": "survived",
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true,
+    "stratification_verified": true,
+    "training_class_distribution": {
+        "0": 0.6165730337078652,
+        "1": 0.38342696629213485
+    },
+    "overlapping_indices": 0
+}
